@@ -531,6 +531,7 @@ export const navLinks: NavLink[] = [
   { label: 'What We Do', to: '/programs' },
   { label: 'Leadership', to: '/leadership' },
   { label: 'Gallery', to: '/gallery' },
+  { label: 'Events', to: '/events' },
   { label: 'Get Involved', to: '/get-involved' },
   { label: 'Contact', to: '/contact' },
 ]
