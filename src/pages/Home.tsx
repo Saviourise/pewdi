@@ -5,6 +5,7 @@ import AccentBar from '../components/ui/AccentBar'
 import ProgramCard from '../components/ProgramCard'
 import GalleryGrid from '../components/GalleryGrid'
 import MottoBanner from '../components/MottoBanner'
+import FAQ from '../components/FAQ'
 import CTASection from '../components/CTASection'
 import {
   about,
@@ -45,7 +46,7 @@ export default function Home() {
             <AccentBar className="mt-6" />
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
               We work to restore hope and dignity to vulnerable women, children,
-              widows and the less privileged — promoting education, healthcare and
+              widows and the less privileged, promoting education, healthcare and
               sustainable livelihoods for lasting social change.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
@@ -181,6 +182,8 @@ export default function Home() {
           <GalleryGrid images={allGalleryImages.slice(0, 6)} altPrefix="Impact photo" />
         </div>
       </section>
+
+      <FAQ />
 
       <CTASection />
     </>

@@ -2,7 +2,7 @@ import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import GalleryGrid from '../components/GalleryGrid'
 import CTASection from '../components/CTASection'
-import { galleryGroups } from '../data/organization'
+import { featuredImages, galleryGroups } from '../data/organization'
 
 export default function Gallery() {
   return (
@@ -11,6 +11,7 @@ export default function Gallery() {
         eyebrow="Gallery"
         title="Building a legacy of impact"
         subtitle="A window into our outreaches, empowerment programmes and the communities we serve. Select any photo to view it larger."
+        bgImage={featuredImages.gallery}
       />
 
       {galleryGroups.map((group, i) => (

@@ -5,7 +5,7 @@ interface AccentBarProps {
 
 /**
  * The organisation's signature accent, rendered as three flat, solid colour
- * segments (forest green, gold, red) — a gradient-free version of the bar used
+ * segments (forest green, gold, red), a gradient-free version of the bar used
  * throughout the printed profile.
  */
 export default function AccentBar({ className = '', align = 'left' }: AccentBarProps) {

@@ -2,7 +2,7 @@ import { Share2, Briefcase, Megaphone } from 'lucide-react'
 import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import ContactForm from '../components/ContactForm'
-import { involvementOptions } from '../data/organization'
+import { featuredImages, involvementOptions } from '../data/organization'
 
 const otherWays = [
   {
@@ -13,7 +13,7 @@ const otherWays = [
   {
     icon: Briefcase,
     title: 'Offer your skills',
-    text: 'Lend your professional skills — training, mentoring, healthcare, legal or creative — to our work.',
+    text: 'Lend your professional skills (training, mentoring, healthcare, legal or creative) to our work.',
   },
   {
     icon: Megaphone,
@@ -28,7 +28,8 @@ export default function GetInvolved() {
       <PageHero
         eyebrow="Get Involved"
         title="Be part of the change"
-        subtitle="Together, we create joy for many generations. There are many ways to support our work — volunteer, partner, or advocate with us."
+        subtitle="Together, we create joy for many generations. There are many ways to support our work: volunteer, partner, or advocate with us."
+        bgImage={featuredImages.getInvolved}
       />
 
       {/* Ways to get involved */}

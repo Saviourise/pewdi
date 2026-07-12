@@ -1,10 +1,10 @@
 @import 'tailwindcss';
 
 /* ------------------------------------------------------------------ *
- * Prudent Edo Women Development Initiative — design tokens
+ * Prudent Edo Women Development Initiative - design tokens
  * Brand palette taken from the organisation's profile: deep forest
  * green (primary), gold/amber, and red accent. No gradients are used
- * anywhere in the UI — all fills are flat, solid colour.
+ * anywhere in the UI. All fills are flat, solid colour.
  * ------------------------------------------------------------------ */
 @theme {
   --color-forest: #0f5a34;
@@ -89,5 +89,16 @@
     letter-spacing: 0.22em;
     text-transform: uppercase;
     color: var(--color-crimson);
+  }
+
+  /* FAQ accordion (native <details>) */
+  details.faq > summary {
+    list-style: none;
+  }
+  details.faq > summary::-webkit-details-marker {
+    display: none;
+  }
+  details.faq[open] .faq-icon {
+    transform: rotate(45deg);
   }
 }

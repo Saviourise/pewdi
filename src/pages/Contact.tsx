@@ -2,7 +2,7 @@ import { MapPin, Phone, Mail, MessageCircle, BadgeCheck } from 'lucide-react'
 import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import ContactForm from '../components/ContactForm'
-import { org } from '../data/organization'
+import { featuredImages, org } from '../data/organization'
 
 export default function Contact() {
   const whatsapp = `https://wa.me/234${org.phones[0].replace(/^0/, '')}`
@@ -12,7 +12,8 @@ export default function Contact() {
       <PageHero
         eyebrow="Get In Touch"
         title="Contact Us"
-        subtitle="We'd love to hear from you — whether you want to support our work, volunteer, partner, or simply learn more."
+        subtitle="We'd love to hear from you, whether you want to support our work, volunteer, partner, or simply learn more."
+        bgImage={featuredImages.contact}
       />
 
       <section className="container-x py-16 sm:py-20">
@@ -91,7 +92,7 @@ export default function Contact() {
                 <span className="font-semibold text-forest-dark">
                   Registered non-profit
                 </span>{' '}
-                <span className="text-slate">— {org.rc}</span>
+                <span className="text-slate">· {org.rc}</span>
               </span>
             </div>
           </div>

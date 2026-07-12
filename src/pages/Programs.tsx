@@ -10,7 +10,7 @@ import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import ProgramCard from '../components/ProgramCard'
 import CTASection from '../components/CTASection'
-import { programs } from '../data/organization'
+import { featuredImages, programs } from '../data/organization'
 
 const approach = [
   { icon: Megaphone, label: 'Advocacy & awareness campaigns' },
@@ -27,7 +27,8 @@ export default function Programs() {
       <PageHero
         eyebrow="What We Do"
         title="Our Programmes"
-        subtitle="From restoring hope to wounded women to protecting children and empowering communities — our work meets people where they are and helps them thrive."
+        subtitle="From restoring hope to wounded women to protecting children and empowering communities, our work meets people where they are and helps them thrive."
+        bgImage={featuredImages.programs}
       />
 
       {/* Programmes grid */}

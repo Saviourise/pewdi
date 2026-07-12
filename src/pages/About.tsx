@@ -20,6 +20,7 @@ export default function About() {
         eyebrow="Who We Are"
         title="About the Organisation"
         subtitle="A non-profit, non-governmental organisation dedicated to improving the lives of vulnerable individuals and communities."
+        bgImage={featuredImages.aboutHero}
       />
 
       {/* About */}
@@ -35,7 +36,7 @@ export default function About() {
             <BadgeCheck className="h-6 w-6 text-forest" aria-hidden="true" />
             <span className="text-sm">
               <span className="font-semibold text-forest-dark">Registered non-profit</span>{' '}
-              <span className="text-slate">— {org.rc}</span>
+              <span className="text-slate">· {org.rc}</span>
             </span>
           </div>
         </div>
@@ -98,7 +99,7 @@ export default function About() {
             align="center"
             eyebrow="What Guides Us"
             title="Our Core Values"
-            subtitle="Nine values shape how we serve, partner and grow — every single day."
+            subtitle="Nine values shape how we serve, partner and grow, every single day."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {coreValues.map((value) => (
