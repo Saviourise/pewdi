@@ -38,7 +38,7 @@ export default function Home() {
         <div className="container-x py-24 text-white sm:py-32">
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-gold">
-              Non-profit • {org.addressShort}
+              Non-profit Nigerian
             </p>
             <h1 className="mt-5 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
               Restoring hope, empowering women, building communities.
